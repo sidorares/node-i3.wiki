@@ -1,0 +1,1 @@
+See also https://github.com/rgtk/node-i3wm
